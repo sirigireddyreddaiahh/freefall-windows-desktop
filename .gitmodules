@@ -1,0 +1,6 @@
+[submodule "freefall"]
+	path = freefall
+	url = https://github.com/walidboulanouar/freefall.git
+[submodule "opensky-ui"]
+	path = opensky-ui
+	url = https://github.com/saadkamal/opensky.git
